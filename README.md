@@ -66,6 +66,10 @@ The measured RC cutoff differed from the theoretical prediction. The report disc
 - Diagnosing circuit wiring and digital logic errors.
 - Recognizing measurement limitations: the report records a noisy operational-amplifier buffer that was not used for one experiment, and intermittent display issues in the counter experiment.
 
+## Detailed laboratory reports
+
+Explore the [report collection](reports/README.md) for the digital logic, transient circuit and frequency response experiments.
+
 ## Academic context
 
 Ighor Halmenschlager Reis — KTH Royal Institute of Technology.
