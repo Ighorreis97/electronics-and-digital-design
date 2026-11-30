@@ -1,5 +1,7 @@
 # Electronics and Digital Logic Engineering
 
+[Engineering portfolio](https://github.com/Ighorreis97) · Circuit simulation · digital logic · measurements
+
 A portfolio of physical circuit experiments and digital logic design completed during ICT engineering studies at KTH Royal Institute of Technology.
 
 The work combines theoretical calculations, circuit simulation, breadboard prototyping, instrumentation and experimental troubleshooting.
