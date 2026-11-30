@@ -6,6 +6,10 @@ The work combines theoretical calculations, circuit simulation, breadboard proto
 
 **Status:** Documentation of completed laboratory work. Original simulation files, circuit photographs and measurement traces are not included yet.
 
+## Independent hardware design
+
+[Custom microphone PCB design](microphone-pcb-design/README.md) — a routed KiCad board integrating a microphone preamplifier, DC–DC converter and through-hole components. The project is documented at the design stage; fabrication and electrical validation are not yet established.
+
 ## Tools and components
 
 - Logisim for digital logic simulation.
