@@ -8,7 +8,7 @@ The work combines theoretical calculations, circuit simulation, breadboard proto
 
 ## Independent hardware design
 
-[Custom microphone PCB design](microphone-pcb-design/README.md) — a routed KiCad board integrating a microphone preamplifier, DC–DC converter and through-hole components. The project is documented at the design stage; fabrication and electrical validation are not yet established.
+[Custom microphone PCB design](https://github.com/Ighorreis97/microphone-pcb-design) — a routed KiCad board integrating a microphone preamplifier, DC–DC converter and through-hole components. The project is documented at the design stage; fabrication and electrical validation are not yet established.
 
 ## Tools and components
 
