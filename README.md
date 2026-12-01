@@ -8,6 +8,16 @@ The work combines theoretical calculations, circuit simulation, breadboard proto
 
 **Status:** Documentation of completed laboratory work. Original simulation files, circuit photographs and measurement traces are not included yet.
 
+## Selected laboratory results
+
+![Finite-state machine architecture redrawn from the original digital-design report](images/fsm-architecture.svg)
+
+**Digital design:** Next-state logic, multiplexers and two D flip-flops implement a sequential circuit. The original Lab 3 report documents the simulated circuit and breadboard prototype (page 8).
+
+![Theoretical and observed filter frequencies](images/filter-frequency-comparison.svg)
+
+**Analog electronics:** Comparison of the reported theoretical and observed cutoff/center frequencies. The RC experiment illustrates the difference between ideal calculations and practical measurements.
+
 ## Independent hardware design
 
 [Custom microphone PCB design](https://github.com/Ighorreis97/microphone-pcb-design) — a routed KiCad board integrating a microphone preamplifier, DC–DC converter and through-hole components. The PCB has been fabricated and is awaiting component soldering and electrical testing.
@@ -74,7 +84,15 @@ The measured RC cutoff differed from the theoretical prediction. The report disc
 
 ## Detailed laboratory reports
 
-Explore the [report collection](reports/README.md) for the digital logic, transient circuit and frequency response experiments.
+Read the browser-friendly technical reports below; no PDF viewer is required.
+
+| Report | Contents |
+| --- | --- |
+| [Digital logic](reports/digital-logic.md) | MOSFET logic, multiplexers, finite-state machines and counters |
+| [DC circuits and transients](reports/dc-and-transients.md) | DC circuits, RC/RL response, rectification |
+| [Frequency response](reports/frequency-response.md) | RL, RC and RLC filter experiments |
+
+[Full report index](reports/README.md). Original report photos and native simulation files are not included. The two visuals above are clearly labeled redrawings of the report architecture and data.
 
 ## Academic context
 
