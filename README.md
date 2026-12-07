@@ -6,21 +6,17 @@ A portfolio of physical circuit experiments and digital logic design completed d
 
 The work combines theoretical calculations, circuit simulation, breadboard prototyping, instrumentation and experimental troubleshooting.
 
-## From Logisim to breadboard
+**Status:** Documentation of completed laboratory work. Original simulation files, circuit photographs and measurement traces are not included yet.
 
-I modeled the Lab 3 state machine in Logisim, then built it with logic gates, multiplexers and two D flip-flops. The schematic and prototype photo are from the original lab report.
+## Selected laboratory results
 
-| Logisim circuit | Breadboard prototype |
-| --- | --- |
-| [![Logisim simulation of the state machine with two flip-flops](images/fsm-logisim.png)](images/fsm-logisim.png) | [![Breadboard state machine with LEDs and physical push buttons](images/fsm-breadboard.jpg)](images/fsm-breadboard.jpg) |
+![Finite-state machine architecture redrawn from the original digital-design report](images/fsm-architecture.svg)
 
-[Read the digital logic lab notes](reports/digital-logic.md) · [View the simplified state-machine diagram](images/fsm-architecture.svg)
-
-## Analog filter measurements
+**Digital design:** Next-state logic, multiplexers and two D flip-flops implement a sequential circuit. The original Lab 3 report documents the simulated circuit and breadboard prototype (page 8).
 
 ![Theoretical and observed filter frequencies](images/filter-frequency-comparison.svg)
 
-Measured cutoffs are shown alongside the calculations from the original labs. In the RC low-pass experiment, I calculated 5.3 kHz and observed approximately 4.5 kHz.
+**Analog electronics:** Comparison of the reported theoretical and observed cutoff/center frequencies. The RC experiment illustrates the difference between ideal calculations and practical measurements.
 
 ## Independent hardware design
 
@@ -96,7 +92,7 @@ Read the browser-friendly technical reports below; no PDF viewer is required.
 | [DC circuits and transients](reports/dc-and-transients.md) | DC circuits, RC/RL response, rectification |
 | [Frequency response](reports/frequency-response.md) | RL, RC and RLC filter experiments |
 
-[Full report index](reports/README.md). The portfolio includes selected original lab figures, browser-readable notes and a plot of the recorded filter results.
+[Full report index](reports/README.md). Original report photos and native simulation files are not included. The two visuals above are clearly labeled redrawings of the report architecture and data.
 
 ## Academic context
 
