@@ -1,6 +1,6 @@
 # DC and time-dependent circuits
 
-Source: electronics lab report, April 2026, pp. 1–19.
+[Analog electronics lab report, April 2026, pp. 1–19](analog-electronics-labs-1-3.pdf)
 
 ## Lab 1 — DC measurements
 
@@ -20,7 +20,7 @@ The report records a theoretical RL time constant of approximately 10 µs and a 
 | RC, series capacitors | 6 µs |
 | RC, parallel capacitors | 23 µs |
 
-The report explains the opposite trends for series and parallel inductor versus capacitor combinations. These estimates are transcribed from its calculations and discussion; original traces are not included here.
+The report explains the opposite trends for series and parallel inductor versus capacitor combinations. The original PicoScope traces for the series and parallel comparisons appear on pages 11 and 16 of the report.
 
 ## Rectification and smoothing
 

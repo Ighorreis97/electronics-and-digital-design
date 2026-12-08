@@ -1,6 +1,6 @@
 # Digital logic and physical circuit implementation
 
-Source: IE1204 lab report, October 2025, pp. 2–10.
+[IE1204 digital design lab report, October 2025, pp. 2–10 (public copy)](ie1204-digital-design.pdf)
 
 ## Lab 1 — Boolean functions and MOSFET implementation
 
@@ -22,4 +22,4 @@ Translated the state diagram into a state table and Karnaugh maps for the next-s
 
 Built a sequential display circuit with a 74HC161 four-bit counter, 74HC138 decoder, 1N4148 diodes and a 4543B seven-segment decoder. The report describes intermittent failure to display zero when more diode connections were installed. The cause was not conclusively established.
 
-These experiments demonstrate design translation, physical implementation and systematic troubleshooting. The original lab-specific personal input parameters are deliberately excluded.
+Page 8 contains the Logisim simulation and a photograph of the assembled circuit. Both appear side by side in the [project gallery](../README.md#a-finite-state-machine-from-logisim-to-hardware). A [simplified circuit diagram](../images/fsm-architecture.svg) is also available.

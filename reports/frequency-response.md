@@ -1,6 +1,6 @@
 # Frequency-selective filters
 
-Source: electronics lab report, April 2026, pp. 19–31.
+[Analog electronics lab report, April 2026, pp. 19–31](analog-electronics-labs-1-3.pdf)
 
 The experiments followed the same workflow: calculate the expected response, simulate with QUCS, build the circuit, generate signals using PicoScope's arbitrary waveform generator, and compare the measurements with the predicted behavior.
 
@@ -20,4 +20,4 @@ The predicted center frequency was approximately 5.03 kHz. Measurements near 5 k
 
 The report compares sinusoidal and square-wave inputs near 5 kHz using both waveform and spectrum views. The spectrum of the square wave shows multiple frequency components, illustrating how a band-pass circuit changes the harmonic content of a signal.
 
-These are results from the original laboratory work, not newly measured or independently reproduced values. The physical circuit photographs, schematics and traces remain in the original report.
+Figures 66 and 68 show the square-wave input and filtered output in the time and frequency domains. Both captures are visible in the [project gallery](../README.md#a-band-pass-filter-on-the-bench). The [frequency comparison](../images/filter-frequency-comparison.svg) summarizes the reported results for all three filters.
